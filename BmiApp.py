@@ -1,4 +1,4 @@
-import streamlit as si
+import streamlit as st
 
 st.markdown("# :red[🏋️ คำนวณค่าดัชนีมวลกาย BMI]")
 st.write("กรอกน้ำหนัก & ส่วนสูงของคุณ")
