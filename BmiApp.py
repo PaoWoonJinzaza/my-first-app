@@ -1,6 +1,6 @@
 import streamlit as si
 
-st.markdown('# :red[🏋️ คำนวนค่าดัชนีมวลกาย BMI]")
+st.markdown("# :red[🏋️ คำนวนค่าดัชนีมวลกาย BMI]")
 st.write("กรอกน้ำหนัก & ส่วนสูงของคุณ")
 
 weight = st.number_input("กรอกน้ำหนักของคุณ (กิโลกรัม):", min_value=1.0, value=1.0)
