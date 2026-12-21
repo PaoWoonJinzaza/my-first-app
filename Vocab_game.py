@@ -161,35 +161,35 @@ ans2 = st.text_input(
     value=st.session_state.ans2_val,
 )
 ans3 = st.text_input(
-    "ข้อ 1: Monkey love 'b_n__a'🍌",
+    "ข้อ 3: Monkey love 'b_n__a'🍌",
     value=st.session_state.ans1_val,
 )
 ans4 = st.text_input(
-    "ข้อ 2: 'av__ad_' from mexico. 🥑",
+    "ข้อ 4: 'av__ad_' from mexico. 🥑",
     value=st.session_state.ans2_val,
 )
 ans5 = st.text_input(
-    "ข้อ 1: 'bl__b_r_y' is not even blue. 🫐",
+    "ข้อ 5: 'bl__b_r_y' is not even blue. 🫐",
     value=st.session_state.ans1_val,
 )
 ans6 = st.text_input(
-    "ข้อ 2: 'm_ng_' is popular among gen alpha. 🥭 ",
+    "ข้อ 6: 'm_ng_' is popular among gen alpha. 🥭 ",
     value=st.session_state.ans2_val,
 )
 ans7 = st.text_input(
-    "ข้อ 1: 'st__b_rr_' is not a berry. 🍓 ",
+    "ข้อ 7: 'st__b_rr_' is not a berry. 🍓 ",
     value=st.session_state.ans1_val,
 )
 ans8 = st.text_input(
-    "ข้อ 2: the thai gen Z's slang of 'or__g_' use to call one of the thai politic party. 🍊 ",
+    "ข้อ 8: the thai gen Z's slang of 'or__g_' use to call one of the thai politic party. 🍊 ",
     value=st.session_state.ans2_val,
 )
 ans9 = st.text_input(
-    "ข้อ 1: 'w_t__m_lo_' is popular in africa. 🍉 ",
+    "ข้อ 9: 'w_t__m_lo_' is popular in africa. 🍉 ",
     value=st.session_state.ans1_val,
 )
 ans10 = st.text_input(
-    "ข้อ 2: apple pen 'p_ne_p_le' pen. 🍍",
+    "ข้อ 10: apple pen 'p_ne_p_le' pen. 🍍",
     value=st.session_state.ans2_val,
 )
 
